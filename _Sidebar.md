@@ -14,12 +14,13 @@ Usage
 
 1. [[User Identity|u.User Identity]]
 2. [[Tracking|u.Tracking]]
+  - [[Event Flushing|u.Tracking#event-flushing]]
+  - [[Purchases|u.Tracking#purchases]]
 3. [[Sessions|u.Sessions]]
-
 
 
 ---
 
 External Links
 
-
+- [ASDocs](https://distriqt.github.io/ANE-Exponea/asdocs/)
